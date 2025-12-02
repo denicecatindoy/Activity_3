@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading Books: A Rewarding Hobby</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .poster {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            width: 280px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .poster h1 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .poster p {
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .poster h2 {
+            font-size: 1.2rem;
+            color: #e74c3c;
+            margin-top: 20px;
+        }
+
+        .poster ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster">
+        <!-- Main Title -->
+        <h1>Reading Books</h1>
+
+        <!-- Short Introduction -->
+        <p>Reading books is a rewarding hobby that opens doors to knowledge, creativity, and entertainment. Whether fiction or non-fiction, books have a unique way of enriching our lives.</p>
+
+        <!-- Section Heading 1 -->
+        <h2>Why Read Books?</h2>
+
+        <!-- Information -->
+        <p>Reading enhances your imagination, improves vocabulary, and offers a relaxing break from daily life. It’s an engaging activity for anyone who enjoys learning and discovering new ideas.</p>
+
+        <!-- List of 3-5 Facts -->
+        <ul>
+            <li>Improves focus and concentration</li>
+            <li>Boosts creativity and imagination</li>
+            <li>Expands vocabulary and knowledge</li>
+            <li>Helps reduce stress and promotes relaxation</li>
+        </ul>
+
+        <!-- Section Heading 2 -->
+        <h2>Start Your Reading Journey!</h2>
+
+        <!-- Short Closing Paragraph -->
+        <p>Find a book that sparks your interest, and start reading today to discover new worlds and ideas!</p>
+    </div>
+
+</body>
+</html>
